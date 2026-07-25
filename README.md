@@ -26,6 +26,7 @@ A dramatic banana challenged the moon to a dance battle inside an elevator that 
 
 ```bash
 node script.js
+```
 
 ## What I Learned
 
