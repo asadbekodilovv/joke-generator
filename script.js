@@ -86,4 +86,4 @@ function generateJoke() {
   return `${character} ${action} ${place} ${reason}.`;
 }
 
-console.log(generateJoke());
+console.log('Today\'s joke: ' + generateJoke());
