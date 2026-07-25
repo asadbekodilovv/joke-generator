@@ -10,7 +10,7 @@ The goal of this project is to practice JavaScript fundamentals while building s
 
 ```txt
 A dramatic banana challenged the moon to a dance battle inside an elevator that only goes sideways because gravity forgot its password.
-
+```
 ## Technologies Used
 
 - JavaScript
